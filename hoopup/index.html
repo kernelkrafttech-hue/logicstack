@@ -1,8 +1,8 @@
 <!doctype html>
 <!--
-  HOOP UP! privacy policy (Google Play + Apple App Store).
+  HOOP UP! privacy policy, one page for both stores: Apple App Store (iPhone, iPad) and Google Play (Android).
   Host this file at a public URL (e.g. GitHub Pages) and paste that URL into
-  Play Console > Policy > App content > Privacy policy, and App Store Connect > App Privacy.
+  App Store Connect > App Privacy > Privacy Policy URL, and Play Console > Policy > App content > Privacy policy.
   If the app ever adds ads, analytics, accounts, online play or real-money purchases, update this page first.
 -->
 <html lang="en">
@@ -10,7 +10,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hoop Up! Privacy Policy</title>
-<meta name="description" content="Privacy policy for the Hoop Up! mobile basketball game by LogicStack. Hoop Up! does not collect, store or share any personal data.">
+<meta name="description" content="Privacy policy for the Hoop Up! basketball game by LogicStack on iPhone, iPad and Android. Hoop Up! does not collect, store or share any personal data.">
 <meta name="robots" content="index, follow">
 <style>
   :root {
@@ -58,7 +58,10 @@
   .ball::before { inset: -2px 19px; border-width: 0 2px; border-radius: 0; }
   .ball::after { inset: 19px -2px; border-width: 2px 0; border-radius: 0; }
   h1 { font-size: 30px; line-height: 1.2; margin: 0; letter-spacing: -.01em; }
-  .meta { color: var(--muted); font-size: 14px; margin: 4px 0 28px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 4px 0 10px; }
+  .platforms { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+  .platforms li { margin: 0; font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+  .platforms span { color: var(--muted); font-weight: 400; }
   .summary {
     background: var(--ok-soft); border: 1px solid color-mix(in srgb, var(--ok) 35%, transparent);
     border-radius: 14px; padding: 18px 20px; margin-bottom: 28px;
@@ -100,16 +103,20 @@
   <div class="ball" aria-hidden="true"></div>
   <h1>Hoop Up! Privacy Policy</h1>
 </header>
-<p class="meta">Effective date: October 25, 2026 · Developer: LogicStack · Applies to Hoop Up! on Android (Google Play) and iOS (Apple App Store)</p>
+<p class="meta">Effective date: October 25, 2026 · Last updated: December 24, 2026 · Developer: LogicStack</p>
+<ul class="platforms" aria-label="This policy applies to">
+  <li>iPhone and iPad <span>· Apple App Store</span></li>
+  <li>Android <span>· Google Play</span></li>
+</ul>
 
 <section class="summary">
   <h2>The short version</h2>
-  <p>Hoop Up! does not collect, store, sell or share any personal information. The game has no accounts, no ads, no analytics, no tracking and no internet connection. Your progress is saved only on your own device.</p>
+  <p>Hoop Up! does not collect, store, sell or share any personal information. The game has no accounts, no ads, no analytics, no tracking and no internet connection. Your progress is saved only on your own device. This is the same on iPhone, iPad and Android.</p>
 </section>
 
 <div class="card">
   <h2>1. Who we are</h2>
-  <p>Hoop Up! (“the app”, “the game”) is a single-player arcade basketball game made by LogicStack (“we”, “us”). This policy explains how the app handles information. If you have questions, contact us at <a href="mailto:kernelkrafttech@gmail.com">kernelkrafttech@gmail.com</a>.</p>
+  <p>Hoop Up! (“the app”, “the game”) is a single-player arcade basketball game made by LogicStack (“we”, “us”). This policy explains how the app handles information. It applies to Hoop Up! on iPhone and iPad, downloaded from the Apple App Store, and on Android phones and tablets, downloaded from Google Play. The game handles information the same way on all of them; where something differs, it is labelled below. If you have questions, contact us at <a href="mailto:kernelkrafttech@gmail.com">kernelkrafttech@gmail.com</a>.</p>
 </div>
 
 <div class="card">
@@ -129,6 +136,11 @@
       <tr><td>Health, fitness or biometric data</td><td class="no">No</td></tr>
     </tbody>
   </table>
+  <p>This matches what we have declared to each store:</p>
+  <ul>
+    <li><span class="tag">Apple App Store</span>App Privacy label: <strong>Data Not Collected</strong>.</li>
+    <li><span class="tag">Google Play</span>Data safety section: <strong>no data collected, no data shared</strong>.</li>
+  </ul>
 </div>
 
 <div class="card">
@@ -140,6 +152,7 @@
     <li>career, tournament and match statistics</li>
     <li>daily challenge progress</li>
     <li>settings such as sound volume, vibration and difficulty</li>
+    <li>a nickname, if you choose to type one in the settings. It is shown only on your own screen</li>
   </ul>
   <p>This file never leaves your device through the app, and we cannot see or access it. Coins and items in the game are earned by playing. They have no real-money value and cannot be bought.</p>
   <p>If you have turned on your device’s own backup service (such as iCloud Backup or Google backup), that service may include the game’s save file in your device backup. Those backups are handled by Apple or Google under their own privacy policies, not by us.</p>
@@ -147,8 +160,9 @@
 
 <div class="card">
   <h2>4. Permissions</h2>
+  <p><span class="tag">iPhone and iPad</span>The app asks for <strong>no permissions</strong> and never shows a permission prompt. It does not access your location, contacts, photos, camera, microphone, Bluetooth, health data or advertising identifier, and it does not ask to track you. Vibration on iPhone needs no permission, and you can turn it off in the game’s settings.</p>
+  <p>The App Store version includes Apple’s privacy manifest. It declares that the game uses three standard system functions (file dates, the time since the device started, and free storage space) only to save your progress and run the game on your device. None of that information leaves your device.</p>
   <p><span class="tag">Android</span>The app requests only the <strong>vibrate</strong> permission, used for haptic feedback during play. You can turn vibration off in the game’s settings. The app does not request internet access.</p>
-  <p><span class="tag">iOS</span>The app does not request access to your location, contacts, photos, camera, microphone or tracking.</p>
 </div>
 
 <div class="card">
@@ -171,8 +185,8 @@
   <h2>7. Data retention and deletion</h2>
   <p>We hold no data about you, so there is nothing for us to retain or delete. Your game save stays on your device until you remove it:</p>
   <ul>
+    <li><span class="tag">iPhone and iPad</span>Delete the app: touch and hold its icon, then choose Remove App → Delete App. To remove it from backups, go to Settings → your name → iCloud → iCloud Backup.</li>
     <li><span class="tag">Android</span>Uninstall the app, or go to Settings → Apps → Hoop Up! → Storage → Clear storage.</li>
-    <li><span class="tag">iOS</span>Delete the app from your device. To remove it from backups, manage your iCloud Backup in Settings.</li>
   </ul>
 </div>
 
@@ -188,7 +202,7 @@
 
 <div class="card">
   <h2>10. Changes to this policy</h2>
-  <p>If a future version of Hoop Up! adds features that handle personal data, such as online play, accounts, ads or purchases, we will update this policy before releasing that version, change the effective date above, and update the app’s Google Play Data safety section and App Store privacy details.</p>
+  <p>If a future version of Hoop Up! adds features that handle personal data, such as online play, accounts, ads or purchases, we will update this policy before releasing that version, change the effective date above, and update the app’s App Store privacy details and Google Play Data safety section.</p>
 </div>
 
 <div class="card">
